@@ -1,3 +1,6 @@
+# The entries for the 12 terms shared with Nuxt come from Nuxt's GLOSSARY.md,
+# and `pnpm glossary` updates them. Every other entry is kept by hand.
+
 terms:
 - term: layer
   match: \blayers?\b

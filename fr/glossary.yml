@@ -1,3 +1,6 @@
+# The entries for the 12 terms shared with Nuxt (11 of them have a French decision) come
+# from Nuxt's GLOSSARY.md, and `pnpm glossary` updates them. Every other entry is kept by hand.
+
 # French decisions that need diglot-only fields. Entries here replace shared entries with
 # the same term in ../glossary.yml.
 terms:
