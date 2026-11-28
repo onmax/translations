@@ -137,6 +137,19 @@ Terminology is in [`glossary.yml`](./glossary.yml) and [`fr/glossary.yml`](./fr/
 
 Style rules are in [`de/style.yml`](./de/style.yml); terminology is in [`glossary.yml`](./glossary.yml) and [`de/glossary.yml`](./de/glossary.yml).
 
+## Glossary
+
+Twelve terms are shared with Nuxt: server route, prerender, auto-import, layer, payload, hydration, directory, bundle, template, helper, package and build. Their French and German decisions (keep, keep with a gloss, or a translation, plus accepted forms and hints) live in Nuxt's [`GLOSSARY.md`](https://raw.githubusercontent.com/onmax/nuxt/docs/glossary-analysis/GLOSSARY.md), and their entries in `fr/glossary.yml` and `de/glossary.yml` come from it. Every other entry, and every other field such as `match` or `caseSensitive`, is kept by hand.
+
+To update the shared entries after the glossary changes:
+
+```bash
+pnpm glossary         # merge GLOSSARY.md into fr/glossary.yml and de/glossary.yml
+pnpm glossary:check   # exit 1 if a file would change
+```
+
+The script runs [glosslint](https://github.com/onmax/glosslint)'s `export --diglot <locale> --merge <locale>/glossary.yml` for each locale in `diglot.config.ts`. The merge keeps comments, order and hand-written entries. Set `NUXT_GLOSSARY_URL` to read the glossary from another URL, or pass `--glossary <path>` for a local file.
+
 ## License
 
 Published under the [MIT License](./LICENSE).
