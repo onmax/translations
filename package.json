@@ -11,12 +11,15 @@
     "validate": "diglot validate",
     "status": "diglot status",
     "x18n": "x18n",
-    "ui": "x18n ui"
+    "ui": "x18n ui",
+    "glossary": "node scripts/glossary.ts",
+    "glossary:check": "node scripts/glossary.ts --check"
   },
   "devDependencies": {
     "@diglot/cli": "^0.2.0",
     "@diglot/core": "^0.2.0",
     "@diglot/x18n": "^0.2.0",
-    "@x18n/cli": "^0.1.10"
+    "@x18n/cli": "^0.1.10",
+    "glosslint": "https://pkg.pr.new/glosslint@eea6ad3"
   }
 }
